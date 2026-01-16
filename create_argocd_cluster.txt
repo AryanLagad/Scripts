@@ -1,0 +1,5 @@
+ argocd login 52.53.156.187:32738 --username admin
+ argocd cluster list
+ argocd cluster add kind-kind-multi-node --name wanderlust-cluster
+ nano ~/.kube/config
+
